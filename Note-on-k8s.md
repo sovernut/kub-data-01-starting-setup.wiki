@@ -10,4 +10,4 @@
 * selector set to label name of `Pods`
 * `port` is expose port, `targetPort` is inside container port (port that app listen to)
 
-****this note write based on my understanding of this subject. feel free to correct thanks!** 😄  
+****note if anything incorrect feel free to inform me thanks 😸 
