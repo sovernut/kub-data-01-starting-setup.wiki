@@ -10,4 +10,15 @@
 * selector set to label name of `Pods`
 * `port` is expose port, `targetPort` is inside container port (port that app listen to)
 
-****note if anything incorrect feel free to inform me thanks 😸 
+### Type of Volumes
+* `emptyDir` will create empty dir when Pods is created, when Pods destroyed its also gone.
+* `hostPath` set 2 parameter `path` and `type`
+  * good for one pod environment (such as minikube)
+  * `path` is path in WorkerNode
+  * `type` can set to DirectoryOrCreate to create directory if it not exists.
+* `persistentVolume` is volume that remain persist even Pods destroy ([commit](https://github.com/sovernut/kub-data-01-starting-setup/commit/30e48348b18ef2111ceb7c5efcac41e521a93942))
+  * CSI volume is interface that any Cloud Provider can integrate to k8s
+  * use `persistentVolumeClaim` to use persistentVolume
+
+
+**note if anything incorrect feel free to inform me thanks 😸**
